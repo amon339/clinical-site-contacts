@@ -1,0 +1,23 @@
+# Secrets and plaintext data
+scripts/.contact_key
+.contact_key
+data/contacts.csv
+data/通讯录.csv
+*.csv
+!requirements.txt
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Browser / scraper artifacts
+.chrome-profile/
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
